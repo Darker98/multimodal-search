@@ -1,0 +1,33 @@
+# Python 3.11
+# API framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Supabase
+supabase==2.10.0
+
+# Embeddings (local, no API key needed)
+sentence-transformers==3.3.1
+
+# Config
+python-dotenv==1.0.1
+
+# Text chunking
+tiktoken==0.8.0
+
+# Audio transcription (Groq API)
+groq==0.13.1
+
+# Video processing
+ffmpeg-python==0.2.0
+Pillow==11.0.0
+
+# Frame captioning (BLIP-2)
+transformers==4.47.1
+torch==2.5.1
+accelerate==1.2.1
+
+# Testing
+pytest==8.3.4
+httpx==0.27.2
+pytest-asyncio==0.24.0
